@@ -5,7 +5,7 @@ to sort ints using a bitmap.
 
 ## Build
 
-This is using CMake for driving builds.
+Uses [CMake](https://cmake.org/) for build setup.
 
 ```
 cmake .
